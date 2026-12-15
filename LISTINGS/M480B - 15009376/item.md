@@ -25,9 +25,9 @@ MIC IN (LINE CAN BE WIRED)
   PHANTOM POWER  
   20DB PAD
 
-![M480B - Input Module - 15009376 - 01.jpg](<M480B - Input Module - 15009376 - 01.jpg>)
-![M480B - Input Module - 15009376 - 02.jpg](<M480B - Input Module - 15009376 - 02.jpg>)
-![M480B - Input Module - 15009376 - 03.jpg](<M480B - Input Module - 15009376 - 03.jpg>)
-![M480B - Input Module - 15009376 - 04.jpg](<M480B - Input Module - 15009376 - 04.jpg>)
-![M480B - Input Module - 15009376 - 05.jpg](<M480B - Input Module - 15009376 - 05.jpg>)
-![M480B - Input Module - 15009376 - 06.jpg](<M480B - Input Module - 15009376 - 06.jpg>)
+![M480B - Input Module - 15009376 - 01.jpg](<15009376 - 01.jpg>)
+![M480B - Input Module - 15009376 - 02.jpg](<15009376 - 02.jpg>)
+![M480B - Input Module - 15009376 - 03.jpg](<15009376 - 03.jpg>)
+![M480B - Input Module - 15009376 - 04.jpg](<15009376 - 04.jpg>)
+![M480B - Input Module - 15009376 - 05.jpg](<15009376 - 05.jpg>)
+![M480B - Input Module - 15009376 - 06.jpg](<15009376 - 06.jpg>)

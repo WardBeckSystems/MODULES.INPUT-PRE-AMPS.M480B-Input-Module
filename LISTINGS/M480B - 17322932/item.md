@@ -13,5 +13,5 @@ _Ward beck  Wbs 480b_
 
 Comes with power conditioner
 
-![M480B - Input Module - 17322932 - 01.jpg](<M480B - Input Module - 17322932 - 01.jpg>)
-![M480B - Input Module - 17322932 - 02.jpg](<M480B - Input Module - 17322932 - 02.jpg>)
+![M480B - Input Module - 17322932 - 01.jpg](<17322932 - 01.jpg>)
+![M480B - Input Module - 17322932 - 02.jpg](<17322932 - 02.jpg>)
