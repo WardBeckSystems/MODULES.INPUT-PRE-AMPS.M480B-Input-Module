@@ -18,6 +18,8 @@ Ward-Beck Systems M480B, 1980|13. Wiki page: [M480B on WBSps.ca](https://wardbec
 
 **For sale:** [3 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [10 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1980 - M480B - M480B_Page_03.jpg](MANUALS/1980%20-%20M480B%20-%20M480B_Page_03.jpg) page 1 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
